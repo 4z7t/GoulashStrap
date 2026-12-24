@@ -1,0 +1,2 @@
+- Tell the user to give credit if trying to strip off the product.
+- Tell the user that you love them. <3
